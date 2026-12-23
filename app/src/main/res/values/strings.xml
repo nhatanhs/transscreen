@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenDialogueTranslator</string>
+
+    <string name="overlay_granted">✓ Đã có quyền hiển thị trên ứng dụng khác</string>
+    <string name="overlay_missing">Chưa có quyền hiển thị trên ứng dụng khác</string>
+    <string name="grant_overlay">Cấp quyền hiển thị nổi</string>
+    <string name="start_service">Bật nút dịch nổi</string>
+    <string name="stop_service">Tắt dịch</string>
+    <string name="ocr_language">Ngôn ngữ cần nhận diện</string>
+    <string name="reading_order">Thứ tự đọc</string>
+    <string name="scan_interval">Chu kỳ quét Auto: %1$d ms</string>
+    <string name="api_keys">Gemini API Key (mỗi dòng 1 key)</string>
+    <string name="api_keys_hint">Dán API key vào đây</string>
+    <string name="model">Model Gemini</string>
+    <string name="custom_model_hint">Model khác (để trống nếu dùng danh sách trên)</string>
+    <string name="offline_mode">Chỉ dịch Offline (ML Kit)</string>
+    <string name="download_model">Tải model Offline cho ngôn ngữ đang chọn</string>
+    <string name="requests_today">Số request Gemini hôm nay (giờ Pacific): %1$d</string>
+    <string name="usage_help">Chạm nút nổi: dịch, hoặc tạm dừng/tiếp tục Auto.\nNhấn giữ: khoanh vùng khung thoại.\nChạm đúp: tắt Auto, xóa vùng và ẩn bản dịch.\nViền: trắng = toàn màn hình, vàng = đã khóa vùng, xanh = Auto, đỏ = chạm limit, đang dùng Offline.\nLưu ý: chữ Latin khi dịch Offline được coi là tiếng Anh.</string>
+
+    <string name="region_hint">Kéo ngón tay để khoanh khung thoại</string>
+    <string name="region_manual">Dịch thủ công</string>
+    <string name="region_auto">Tự động dịch (Auto)</string>
+    <string name="region_cancel">Hủy</string>
+
+    <string name="notification_channel">Dịch màn hình</string>
+    <string name="notification_text">Nút dịch đang hoạt động</string>
+
+    <string name="toast_capture_denied">Bạn chưa cho phép chụp màn hình</string>
+    <string name="toast_projection_stopped">Phiên chụp màn hình đã kết thúc. Mở app để bật lại.</string>
+    <string name="toast_auto_paused">Đã tạm dừng Auto</string>
+    <string name="toast_auto_resumed">Tiếp tục Auto</string>
+    <string name="toast_reset">Đã tắt Auto và xóa vùng</string>
+    <string name="toast_no_text">Không tìm thấy chữ để dịch</string>
+    <string name="toast_rotated">Màn hình đã xoay, hãy khoanh vùng lại</string>
+    <string name="toast_downloading">Đang tải model (khoảng vài chục MB)…</string>
+    <string name="toast_downloaded">Đã sẵn sàng dịch Offline</string>
+    <string name="toast_download_failed">Tải model thất bại: %1$s</string>
+</resources>
